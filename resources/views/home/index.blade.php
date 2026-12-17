@@ -122,6 +122,44 @@
 </div>
 @endif
 
+{{-- Active Reading Plan --}}
+@if($activeReadingPlan && $readingPlanProgress['next'])
+@php $rp = $readingPlanProgress; @endphp
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="card" style="border-top: 3px solid var(--sword-gold); background: linear-gradient(160deg, #fff 70%, rgba(201,168,76,0.05) 100%);">
+            <div class="card-body py-3">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-2">
+                    <p class="mb-0" style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--sword-gold); font-weight: 700;">
+                        <i class="mdi mdi-calendar-check me-1"></i>Reading Plan &mdash; {{ $activeReadingPlan->plan->name }}
+                    </p>
+                    <a href="{{ route('translations.index', ['book' => $rp['next']->book_id, 'chapter' => $rp['next']->chapter_number]) }}" class="btn btn-sm flex-shrink-0" style="background: var(--sword-navy); color: var(--sword-gold); border: 1px solid rgba(201,168,76,0.3); font-weight: 600; font-size: 0.78rem; white-space: nowrap;">
+                        Continue Reading <i class="mdi mdi-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="d-flex justify-content-between align-items-baseline mb-1" style="font-size: 0.82rem;">
+                    <span class="fw-bold" style="color: var(--sword-navy);">{{ $rp['done'] }} of {{ $rp['total'] }} chapters &middot; {{ $rp['percent'] }}%</span>
+                    <span class="text-muted">Next: {{ $rp['next']->book->name }} {{ $rp['next']->chapter_number }}</span>
+                </div>
+                <div class="progress mb-2" style="height: 8px;">
+                    <div class="progress-bar" role="progressbar" style="width: {{ $rp['percent'] }}%; background: var(--sword-gold);"></div>
+                </div>
+                <div class="d-flex flex-wrap gap-3 text-muted" style="font-size: 0.75rem;">
+                    <span>Started {{ $activeReadingPlan->start_date->format('M j') }}</span>
+                    <span>Projected finish {{ $rp['projected_end']->format('M j, Y') }}</span>
+                    <span>Day {{ $rp['today'] }} of {{ $rp['total_days'] }}</span>
+                    @if($rp['days_behind'] > 0)
+                        <span style="color: #d97706;">{{ $rp['days_behind'] }} {{ Str::plural('day', $rp['days_behind']) }} behind</span>
+                    @else
+                        <span style="color: #059669;">On track</span>
+                    @endif
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@endif
+
 {{-- Weekly Digest Preview --}}
 <div class="row mb-4">
     <div class="col-12">

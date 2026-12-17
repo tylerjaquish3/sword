@@ -1,0 +1,366 @@
+Name: Chronological Bible Reading Plan
+Description: Read through the Bible in the order the events occurred chronologically.
+Day 1: Genesis 1-3
+Day 2: Genesis 4-7
+Day 3: Genesis 8-11
+Day 4: Job 1-5
+Day 5: Job 6-9
+Day 6: Job 10-13
+Day 7: Job 14-16
+Day 8: Job 17-20
+Day 9: Job 21-23
+Day 10: Job 24-28
+Day 11: Job 29-31
+Day 12: Job 32-34
+Day 13: Job 35-37
+Day 14: Job 38-39
+Day 15: Job 40-42
+Day 16: Genesis 12-15
+Day 17: Genesis 16-18
+Day 18: Genesis 19-21
+Day 19: Genesis 22-24
+Day 20: Genesis 25-26
+Day 21: Genesis 27-29
+Day 22: Genesis 30-31
+Day 23: Genesis 32-34
+Day 24: Genesis 35-37
+Day 25: Genesis 38-40
+Day 26: Genesis 41-42
+Day 27: Genesis 43-45
+Day 28: Genesis 46-47
+Day 29: Genesis 48-50
+Day 30: Exodus 1-3
+Day 31: Exodus 4-6
+Day 32: Exodus 7-9
+Day 33: Exodus 10-12
+Day 34: Exodus 13-15
+Day 35: Exodus 16-18
+Day 36: Exodus 19-21
+Day 37: Exodus 22-24
+Day 38: Exodus 25-27
+Day 39: Exodus 28-29
+Day 40: Exodus 30-32
+Day 41: Exodus 33-35
+Day 42: Exodus 36-38
+Day 43: Exodus 39-40
+Day 44: Leviticus 1-4
+Day 45: Leviticus 5-7
+Day 46: Leviticus 8-10
+Day 47: Leviticus 11-13
+Day 48: Leviticus 14-15
+Day 49: Leviticus 16-18
+Day 50: Leviticus 19-21
+Day 51: Leviticus 22-23
+Day 52: Leviticus 24-25
+Day 53: Leviticus 26-27
+Day 54: Numbers 1-2
+Day 55: Numbers 3-4
+Day 56: Numbers 5-6
+Day 57: Numbers 7
+Day 58: Numbers 8-10
+Day 59: Numbers 11-13
+Day 60: Numbers 14-15; Psalms 90
+Day 61: Numbers 16-17
+Day 62: Numbers 18-20
+Day 63: Numbers 21-22
+Day 64: Numbers 23-25
+Day 65: Numbers 26-27
+Day 66: Numbers 28-30
+Day 67: Numbers 31-32
+Day 68: Numbers 33-34
+Day 69: Numbers 35-36
+Day 70: Deuteronomy 1-2
+Day 71: Deuteronomy 3-4
+Day 72: Deuteronomy 5-7
+Day 73: Deuteronomy 8-10
+Day 74: Deuteronomy 11-13
+Day 75: Deuteronomy 14-16
+Day 76: Deuteronomy 17-20
+Day 77: Deuteronomy 21-23
+Day 78: Deuteronomy 24-27
+Day 79: Deuteronomy 28-29
+Day 80: Deuteronomy 30-31
+Day 81: Deuteronomy 32-34; Psalms 91
+Day 82: Joshua 1-4
+Day 83: Joshua 5-8
+Day 84: Joshua 9-11
+Day 85: Joshua 12-15
+Day 86: Joshua 16-18
+Day 87: Joshua 19-21
+Day 88: Joshua 22-24
+Day 89: Judges 1-2
+Day 90: Judges 3-5
+Day 91: Judges 6-7
+Day 92: Judges 8-9
+Day 93: Judges 10-12
+Day 94: Judges 13-15
+Day 95: Judges 16-18
+Day 96: Judges 19-21
+Day 97: Ruth 1-4
+Day 98: 1 Samuel 1-3
+Day 99: 1 Samuel 4-8
+Day 100: 1 Samuel 9-12
+Day 101: 1 Samuel 13-14
+Day 102: 1 Samuel 15-17
+Day 103: 1 Samuel 18-20; Psalms 11; Psalms 59
+Day 104: 1 Samuel 21-24
+Day 105: Psalms 7; Psalms 27; Psalms 31; Psalms 34; Psalms 52
+Day 106: Psalms 56; Psalms 120; Psalms 140-142
+Day 107: 1 Samuel 25-27
+Day 108: Psalms 17; Psalms 35; Psalms 54; Psalms 63
+Day 109: 1 Samuel 28-31; Psalms 18
+Day 110: Psalms 121; Psalms 123-125; Psalms 128-130
+Day 111: 2 Samuel 1-4
+Day 112: Psalms 6; Psalms 8-10; Psalms 14; Psalms 16; Psalms 19; Psalms 21
+Day 113: 1 Chronicles 1-2
+Day 114: Psalms 43-45; Psalms 49; Psalms 84-85; Psalms 87
+Day 115: 1 Chronicles 3-5
+Day 116: Psalms 73; Psalms 77-78
+Day 117: 1 Chronicles 6
+Day 118: Psalms 81; Psalms 88; Psalms 92-93
+Day 119: 1 Chronicles 7-10
+Day 120: Psalms 102-104
+Day 121: 2 Samuel 5; 1 Chronicles 11-12
+Day 122: Psalms 133
+Day 123: Psalms 106-107
+Day 124: 2 Samuel 6; 1 Chronicles 13-16
+Day 125: Psalms 1-2; Psalms 15; Psalms 22-24; Psalms 47; Psalms 68
+Day 126: Psalms 89; Psalms 96; Psalms 100-101; Psalms 105; Psalms 132
+Day 127: 2 Samuel 7; 1 Chronicles 17
+Day 128: Psalms 25; Psalms 29; Psalms 33; Psalms 36; Psalms 39
+Day 129: 2 Samuel 8-9; 1 Chronicles 18
+Day 130: Psalms 50; Psalms 53; Psalms 60; Psalms 75
+Day 131: 2 Samuel 10; 1 Chronicles 19; Psalms 20
+Day 132: Psalms 65-67; Psalms 69-70
+Day 133: 2 Samuel 11-12; 1 Chronicles 20
+Day 134: Psalms 32; Psalms 51; Psalms 86; Psalms 122
+Day 135: 2 Samuel 13-15
+Day 136: Psalms 3-4; Psalms 12-13; Psalms 28; Psalms 55
+Day 137: 2 Samuel 16-18
+Day 138: Psalms 26; Psalms 40; Psalms 58; Psalms 61-62; Psalms 64
+Day 139: 2 Samuel 19-21
+Day 140: Psalms 5; Psalms 38; Psalms 41-42
+Day 141: 2 Samuel 22-23; Psalms 57
+Day 142: Psalms 95; Psalms 97-99
+Day 143: 2 Samuel 24; 1 Chronicles 21-22; Psalms 30
+Day 144: Psalms 108-110
+Day 145: 1 Chronicles 23-25
+Day 146: Psalms 131; Psalms 138-139; Psalms 143-145
+Day 147: 1 Chronicles 26-29; Psalms 127
+Day 148: Psalms 111-118
+Day 149: 1 Kings 1-2; Psalms 37; Psalms 71; Psalms 94
+Day 150: Psalms 119
+Day 151: 1 Kings 3-4; 2 Chronicles 1; Psalms 72
+Day 152: Song of Solomon 1-8
+Day 153: Proverbs 1-3
+Day 154: Proverbs 4-6
+Day 155: Proverbs 7-9
+Day 156: Proverbs 10-12
+Day 157: Proverbs 13-15
+Day 158: Proverbs 16-18
+Day 159: Proverbs 19-21
+Day 160: Proverbs 22-24
+Day 161: 1 Kings 5-6; 2 Chronicles 2-3
+Day 162: 1 Kings 7; 2 Chronicles 4
+Day 163: 1 Kings 8; 2 Chronicles 5
+Day 164: 2 Chronicles 6-7; Psalms 136
+Day 165: Psalms 134; Psalms 146-150
+Day 166: 1 Kings 9; 2 Chronicles 8
+Day 167: Proverbs 25-26
+Day 168: Proverbs 27-29
+Day 169: Ecclesiastes 1-6
+Day 170: Ecclesiastes 7-12
+Day 171: 1 Kings 10-11; 2 Chronicles 9
+Day 172: Proverbs 30-31
+Day 173: 1 Kings 12-14
+Day 174: 2 Chronicles 10-12
+Day 175: 1 Kings 15; 2 Chronicles 13-16
+Day 176: 1 Kings 16; 2 Chronicles 17
+Day 177: 1 Kings 17-19
+Day 178: 1 Kings 20-21
+Day 179: 1 Kings 22; 2 Chronicles 18
+Day 180: 2 Chronicles 19-23
+Day 181: Obadiah 1; Psalms 82-83
+Day 182: 2 Kings 1-4
+Day 183: 2 Kings 5-8
+Day 184: 2 Kings 9-11
+Day 185: 2 Kings 12-13; 2 Chronicles 24
+Day 186: 2 Kings 14; 2 Chronicles 25
+Day 187: Jonah 1-4
+Day 188: 2 Kings 15; 2 Chronicles 26
+Day 189: Isaiah 1-4
+Day 190: Isaiah 5-8
+Day 191: Amos 1-5
+Day 192: Amos 6-9
+Day 193: 2 Chronicles 27; Isaiah 9-12
+Day 194: Micah 1-7
+Day 195: 2 Chronicles 28; 2 Kings 16-17
+Day 196: Isaiah 13-17
+Day 197: Isaiah 18-22
+Day 198: Isaiah 23-27
+Day 199: 2 Kings 18; 2 Chronicles 29-31; Psalms 48
+Day 200: Hosea 1-7
+Day 201: Hosea 8-14
+Day 202: Isaiah 28-30
+Day 203: Isaiah 31-34
+Day 204: Isaiah 35-36
+Day 205: Isaiah 37-39; Psalms 76
+Day 206: Isaiah 40-43
+Day 207: Isaiah 44-48
+Day 208: 2 Kings 19; Psalms 46; Psalms 80; Psalms 135
+Day 209: Isaiah 49-53
+Day 210: Isaiah 54-58
+Day 211: Isaiah 59-63
+Day 212: Isaiah 64-66
+Day 213: 2 Kings 20-21
+Day 214: 2 Chronicles 32-33
+Day 215: Nahum 1-3
+Day 216: 2 Kings 22-23; 2 Chronicles 34-35
+Day 217: Zephaniah 1-3
+Day 218: Jeremiah 1-3
+Day 219: Jeremiah 4-6
+Day 220: Jeremiah 7-9
+Day 221: Jeremiah 10-13
+Day 222: Jeremiah 14-17
+Day 223: Jeremiah 18-22
+Day 224: Jeremiah 23-25
+Day 225: Jeremiah 26-29
+Day 226: Jeremiah 30-31
+Day 227: Jeremiah 32-34
+Day 228: Jeremiah 35-37
+Day 229: Jeremiah 38-40; Psalms 74; Psalms 79
+Day 230: 2 Kings 24-25; 2 Chronicles 36
+Day 231: Habakkuk 1-3
+Day 232: Jeremiah 41-45
+Day 233: Jeremiah 46-48
+Day 234: Jeremiah 49-50
+Day 235: Jeremiah 51-52
+Day 236: Lamentations 1-3
+Day 237: Lamentations 4-5
+Day 238: Ezekiel 1-4
+Day 239: Ezekiel 5-8
+Day 240: Ezekiel 9-12
+Day 241: Ezekiel 13-15
+Day 242: Ezekiel 16-17
+Day 243: Ezekiel 18-19
+Day 244: Ezekiel 20-21
+Day 245: Ezekiel 22-23
+Day 246: Ezekiel 24-27
+Day 247: Ezekiel 28-31
+Day 248: Ezekiel 32-34
+Day 249: Ezekiel 35-37
+Day 250: Ezekiel 38-39
+Day 251: Ezekiel 40-41
+Day 252: Ezekiel 42-43
+Day 253: Ezekiel 44-45
+Day 254: Ezekiel 46-48
+Day 255: Joel 1-3
+Day 256: Daniel 1-3
+Day 257: Daniel 4-6
+Day 258: Daniel 7-9
+Day 259: Daniel 10-12
+Day 260: Ezra 1-3
+Day 261: Ezra 4-6; Psalms 137
+Day 262: Haggai 1-2
+Day 263: Zechariah 1-7
+Day 264: Zechariah 8-14
+Day 265: Esther 1-5
+Day 266: Esther 6-10
+Day 267: Ezra 7-10
+Day 268: Nehemiah 1-5
+Day 269: Nehemiah 6-7
+Day 270: Nehemiah 8-10
+Day 271: Nehemiah 11-13; Psalms 126
+Day 272: Malachi 1-4
+Day 273: Luke 1; John 1
+Day 274: Matthew 1; Luke 2
+Day 275: Matthew 2
+Day 276: Matthew 3; Mark 1; Luke 3
+Day 277: Matthew 4; Luke 4-5
+Day 278: John 2-4
+Day 279: Mark 2
+Day 280: John 5
+Day 281: Matthew 12; Mark 3; Luke 6
+Day 282: Matthew 5-7
+Day 283: Matthew 8; Luke 7
+Day 284: Matthew 11
+Day 285: Luke 11
+Day 286: Matthew 13; Luke 8
+Day 287: Mark 4-5
+Day 288: Matthew 9-10
+Day 289: Matthew 14; Mark 6; Luke 9
+Day 290: John 6
+Day 291: Matthew 15; Mark 7
+Day 292: Matthew 16; Mark 8
+Day 293: Matthew 17; Mark 9
+Day 294: Matthew 18
+Day 295: John 7-8
+Day 296: John 9-10
+Day 297: Luke 10
+Day 298: Luke 12-13
+Day 299: Luke 14-15
+Day 300: Luke 16-17
+Day 301: John 11
+Day 302: Luke 18
+Day 303: Matthew 19; Mark 10
+Day 304: Matthew 20-21
+Day 305: Luke 19
+Day 306: Mark 11; John 12
+Day 307: Matthew 22; Mark 12
+Day 308: Matthew 23; Luke 20-21
+Day 309: Mark 13
+Day 310: Matthew 24
+Day 311: Matthew 25
+Day 312: Matthew 26; Mark 14
+Day 313: Luke 22; John 13
+Day 314: John 14-17
+Day 315: Matthew 27; Mark 15
+Day 316: Luke 23; John 18-19
+Day 317: Matthew 28; Mark 16
+Day 318: Luke 24; John 20-21
+Day 319: Acts 1-3
+Day 320: Acts 4-6
+Day 321: Acts 7-8
+Day 322: Acts 9-10
+Day 323: Acts 11-12
+Day 324: Acts 13-14
+Day 325: James 1-5
+Day 326: Acts 15-16
+Day 327: Galatians 1-3
+Day 328: Galatians 4-6
+Day 329: Acts 17-18
+Day 330: 1 Thessalonians 1-5; 2 Thessalonians 1-3
+Day 331: Acts 19
+Day 332: 1 Corinthians 1-4
+Day 333: 1 Corinthians 5-8
+Day 334: 1 Corinthians 9-11
+Day 335: 1 Corinthians 12-14
+Day 336: 1 Corinthians 15-16
+Day 337: 2 Corinthians 1-4
+Day 338: 2 Corinthians 5-9
+Day 339: 2 Corinthians 10-13
+Day 340: Acts 20; Romans 1-3
+Day 341: Romans 4-7
+Day 342: Romans 8-10
+Day 343: Romans 11-13
+Day 344: Romans 14-16
+Day 345: Acts 21-23
+Day 346: Acts 24-26
+Day 347: Acts 27-28
+Day 348: Colossians 1-4; Philemon 1
+Day 349: Ephesians 1-6
+Day 350: Philippians 1-4
+Day 351: 1 Timothy 1-6
+Day 352: Titus 1-3
+Day 353: 1 Peter 1-5
+Day 354: Hebrews 1-6
+Day 355: Hebrews 7-10
+Day 356: Hebrews 11-13
+Day 357: 2 Timothy 1-4
+Day 358: 2 Peter 1-3; Jude 1
+Day 359: 1 John 1-5
+Day 360: 2 John 1; 3 John 1
+Day 361: Revelation 1-5
+Day 362: Revelation 6-11
+Day 363: Revelation 12-18
+Day 364: Revelation 19-22

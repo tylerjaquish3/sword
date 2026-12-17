@@ -26,7 +26,10 @@ class TranslationController extends Controller
 
         $defaultTranslationId = Auth::user()->default_translation_id;
 
-        return view('translations.index', compact('translations', 'books', 'lastLogin', 'defaultTranslationId'));
+        $next = \App\Models\UserReadingPlan::current()?->progress()['next'];
+        $planNext = $next ? ['book_id' => $next->book_id, 'chapter' => $next->chapter_number] : null;
+
+        return view('translations.index', compact('translations', 'books', 'lastLogin', 'defaultTranslationId', 'planNext'));
     }
 
     public function show(Translation $translation)

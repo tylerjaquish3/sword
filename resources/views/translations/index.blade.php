@@ -155,6 +155,13 @@
                         Next <i class="mdi mdi-chevron-right"></i>
                     </button>
                 </div>
+                @if($planNext)
+                <div class="text-center mt-2">
+                    <button type="button" id="btn-next-plan" class="btn btn-sm" style="background: var(--sword-navy); color: var(--sword-gold); border: 1px solid rgba(201,168,76,0.3); font-weight: 600;">
+                        <i class="mdi mdi-calendar-check"></i> Next in Reading Plan <i class="mdi mdi-chevron-double-right"></i>
+                    </button>
+                </div>
+                @endif
             </div>
         </div>
     </div>
@@ -775,6 +782,8 @@ $(document).ready(function() {
         loadBookInfo(bookId);
     }
 
+    var planNext = @json($planNext);
+
     // Load chapters for the initially selected book on page load,
     // defaulting to last-read position unless query params override.
     if (paramTranslation || paramBook || paramChapter) {
@@ -788,6 +797,17 @@ $(document).ready(function() {
             loadReadStatus();
         });
         loadBookInfo($('#book_select').val());
+    } else if (planNext) {
+        // Active reading plan: open the next unread chapter in the plan
+        $('#book_select').val(planNext.book_id).trigger('change.select2');
+        loadChapters(planNext.book_id, function() {
+            $('#chapter_select').val(planNext.chapter);
+            lookupVerses('');
+            lookupVerses(2);
+            loadChapterComments();
+            loadReadStatus();
+        });
+        loadBookInfo(planNext.book_id);
     } else {
         $.get('/chapters/last-read')
             .done(function(last) {
@@ -982,6 +1002,26 @@ $(document).ready(function() {
                 updateChapterNavLabel();
             });
         }
+    });
+
+    // Jump to the next unread chapter in the active reading plan (independent of canonical Next)
+    $('#btn-next-plan').on('click', function() {
+        var $btn = $(this).prop('disabled', true);
+        $.getJSON('{{ route('reading-plans.next') }}', {
+            book_id: $('#book_select').val(),
+            chapter: $('#chapter_select').val()
+        }).done(function(res) {
+            if (res.next) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                navigateToReference(res.next.book_id, res.next.chapter);
+            } else {
+                Swal.fire({ icon: 'info', text: 'No more unread chapters in your reading plan.' });
+            }
+        }).fail(function() {
+            Swal.fire({ icon: 'error', text: 'Could not load your next reading. Please try again.' });
+        }).always(function() {
+            $btn.prop('disabled', false);
+        });
     });
 
     $('#btn-rsel-next').on('click', function() {

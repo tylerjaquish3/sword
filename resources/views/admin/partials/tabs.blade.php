@@ -7,4 +7,8 @@
         <a class="nav-link {{ $active === 'formatting' ? 'active' : '' }}" href="{{ route('admin.formatting') }}">Formatting
         </a>
     </li>
+    <li class="nav-item">
+        <a class="nav-link {{ $active === 'reading-plans' ? 'active' : '' }}" href="{{ route('admin.reading-plans') }}">Reading Plans
+        </a>
+    </li>
 </ul>

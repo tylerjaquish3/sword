@@ -4,7 +4,9 @@ use App\Http\Controllers\Auth\ForgotPasswordController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\Auth\ResetPasswordController;
+use App\Http\Controllers\AdminReadingPlanController;
 use App\Http\Controllers\ChapterController;
+use App\Http\Controllers\ReadingPlanController;
 use App\Http\Controllers\BookController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\MemoryController;
@@ -207,6 +209,12 @@ Route::middleware('auth')->group(function () {
     });
     Route::resource('translations', TranslationController::class);
 
+    // Reading plans (users)
+    Route::get('/reading-plans/active/next', [ReadingPlanController::class, 'next'])->name('reading-plans.next');
+    Route::get('/reading-plans/{readingPlan}', [ReadingPlanController::class, 'show'])->name('reading-plans.show');
+    Route::post('/reading-plans/{readingPlan}/start', [ReadingPlanController::class, 'start'])->name('reading-plans.start');
+    Route::post('/reading-plans/active/{userReadingPlan}/abandon', [ReadingPlanController::class, 'abandon'])->name('reading-plans.abandon');
+
     // Proverbs verse groups (admin-only for now)
     Route::middleware('admin')->group(function () {
         Route::get('/proverbs-groups', [ProverbsGroupController::class, 'index'])->name('proverbs-groups.index');
@@ -226,6 +234,11 @@ Route::middleware('auth')->group(function () {
         Route::post('/admin/users/{user}/activate', [AdminController::class, 'activate'])->name('admin.users.activate');
         Route::post('/admin/users/{user}/deactivate', [AdminController::class, 'deactivate'])->name('admin.users.deactivate');
         Route::delete('/admin/users/{user}', [AdminController::class, 'destroy'])->name('admin.users.destroy');
+
+        Route::get('/admin/reading-plans', [AdminReadingPlanController::class, 'index'])->name('admin.reading-plans');
+        Route::post('/admin/reading-plans/preview', [AdminReadingPlanController::class, 'preview'])->name('admin.reading-plans.preview');
+        Route::post('/admin/reading-plans', [AdminReadingPlanController::class, 'store'])->name('admin.reading-plans.store');
+        Route::delete('/admin/reading-plans/{readingPlan}', [AdminReadingPlanController::class, 'destroy'])->name('admin.reading-plans.destroy');
     });
 
 });

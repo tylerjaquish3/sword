@@ -14,6 +14,36 @@
 <div class="row">
     <div class="col-lg-8 col-12">
 
+        {{-- ── v1.23.0 ──────────────────────────────────────────────── --}}
+        <div class="changelog-entry mb-4">
+            <div class="changelog-header d-flex align-items-center gap-3 mb-3">
+                <span class="changelog-version">v1.23</span>
+                <div>
+                    <div class="changelog-title">Bible Reading Plans</div>
+                    <div class="changelog-date">December 2026</div>
+                </div>
+                <span class="badge changelog-badge-latest ms-auto">Latest</span>
+            </div>
+            <div class="card changelog-card">
+                <div class="card-body">
+                    <ul class="changelog-list">
+                        <li>
+                            <span class="changelog-tag tag-new">New</span>
+                            Reading Plans tab on the Study page: browse plans, see length and books covered, and start one with a projected finish date
+                        </li>
+                        <li>
+                            <span class="changelog-tag tag-new">New</span>
+                            Dashboard card showing reading plan progress with a Continue Reading button
+                        </li>
+                        <li>
+                            <span class="changelog-tag tag-improved">Improved</span>
+                            The Bible reader opens at your next chapter when a reading plan is active
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
         {{-- ── v1.22.0 ──────────────────────────────────────────────── --}}
         <div class="changelog-entry mb-4">
             <div class="changelog-header d-flex align-items-center gap-3 mb-3">
@@ -22,7 +52,6 @@
                     <div class="changelog-title">Noted Verses in Topic Study</div>
                     <div class="changelog-date">November 2026</div>
                 </div>
-                <span class="badge changelog-badge-latest ms-auto">Latest</span>
             </div>
             <div class="card changelog-card">
                 <div class="card-body">

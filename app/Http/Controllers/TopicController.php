@@ -11,7 +11,9 @@ use App\Models\Topic;
 use App\Models\TopicExcludedReference;
 use App\Models\TopicNote;
 use App\Models\Translation;
+use App\Models\ReadingPlan;
 use App\Models\UserRead;
+use App\Models\UserReadingPlan;
 use App\Models\Verse;
 use Carbon\Carbon;
 use Illuminate\Http\Request;
@@ -63,7 +65,14 @@ class TopicController extends Controller
             }
         }
 
-        return view('topics.index', compact('topics', 'activeStudies', 'completedStudies', 'allBooks', 'chaptersReadByBook', 'proverbsGroups', 'proverbsUnassignedCount'));
+        $readingPlans = ReadingPlan::withCount('chapters')->orderBy('name')->get()->each(function ($plan) {
+            $plan->days = $plan->total_days;
+            $plan->books = $plan->booksCovered();
+        });
+        $activeUserPlan = UserReadingPlan::current();
+        $activePlanProgress = $activeUserPlan?->progress();
+
+        return view('topics.index', compact('topics', 'activeStudies', 'completedStudies', 'allBooks', 'chaptersReadByBook', 'proverbsGroups', 'proverbsUnassignedCount', 'readingPlans', 'activeUserPlan', 'activePlanProgress'));
     }
 
     public function create()

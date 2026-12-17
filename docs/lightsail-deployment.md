@@ -204,6 +204,34 @@ Verify after a minute or two: `sudo crontab -l -u www-data` shows the line, and 
    ```
    Choose to redirect HTTP to HTTPS. Only list names that already resolve (`www` fails with `NXDOMAIN` if its record is missing). Don't retry a failing request over and over, since Let's Encrypt rate-limits failures. Then confirm `APP_URL=https://mysword.app` in `.env`, and run `php artisan config:clear`.
 
+### Renewing the HTTPS certificate
+Certbot installs a systemd timer that renews certs automatically (Let's Encrypt certs last 90 days). Nothing should be needed, but to check or fix it by hand, on the server:
+
+```bash
+sudo certbot certificates                       # expiry dates for every cert
+systemctl list-timers | grep certbot            # the auto-renew timer should show a next run
+sudo journalctl -u certbot --no-pager | grep -A2 "Failed to renew"   # why a renewal failed
+sudo certbot renew --dry-run                    # test against staging (does NOT test the real account, see below)
+sudo certbot renew --force-renewal --cert-name mysword.app
+sudo nginx -t && sudo systemctl reload nginx
+echo | openssl s_client -connect mysword.app:443 -servername mysword.app 2>/dev/null | openssl x509 -noout -dates
+```
+
+`--cert-name` limits a forced renewal to one cert. Without it every cert on the box is reissued, which wastes Let's Encrypt rate limits. The box also hosts familypockets.us and tylerwebco.com.
+
+**Past failure (Oct 2026): expired cert, `Account at /etc/letsencrypt/accounts/acme-v01.../<id> does not exist`.** The renewal conf (`/etc/letsencrypt/renewal/mysword.app.conf`) referenced an old ACME v1 account that was missing from this server. `renew --dry-run` still passed, because it uses staging with its own account, so only the real renewal failed. Fix:
+
+```bash
+sudo cp /etc/letsencrypt/renewal/mysword.app.conf ~/mysword.app.conf.bak
+sudo sed -i '/^account = /d' /etc/letsencrypt/renewal/mysword.app.conf
+sudo bash -c 'ls /etc/letsencrypt/accounts/*/directory/'   # needs root for the glob; look for acme-v02
+sudo certbot register --agree-tos -m YOUR_EMAIL            # only if no acme-v02 account exists
+sudo certbot renew --force-renewal --cert-name mysword.app
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+The conf's `server =` line should be `https://acme-v02.api.letsencrypt.org/directory`. If the renewal conf names an `account =` that isn't a folder under `accounts/`, this is the cause.
+
 ### 10. Retire the old copy
 Keep the old app on EC2 for a few days without writes, then stop it. Once you're sure nothing is missing, remove the old Sword folder, release anything you no longer need, and delete the unused GitHub secrets.
 
@@ -221,6 +249,7 @@ Keep the old app on EC2 for a few days without writes, then stop it. Once you're
 | 502 Bad Gateway | nginx can't reach PHP-FPM. Check `sudo tail /var/log/nginx/error.log`. `Permission denied` on the socket means `listen.owner` and `listen.group` in `/etc/php/8.4/fpm/pool.d/www.conf` don't match nginx's user (`grep '^user' /etc/nginx/nginx.conf`, which is `www-data`). Restart `php8.4-fpm` after changing them |
 | 500 error | Check `/var/www/sword/storage/logs/laravel.log`. Common causes are a missing `APP_KEY`, or `storage/`, `bootstrap/cache` and `database/` not writable by `www-data` |
 | Certbot: `NXDOMAIN` | The domain has no DNS record yet. Add it, wait, then retry |
+| Cert expired, certbot: `Account at ... does not exist` | The renewal conf points at a missing account. See "Renewing the HTTPS certificate" above |
 | Wrong site appears | `server_name` doesn't match the domain you requested, so nginx falls back to the first server block. Check `grep server_name /etc/nginx/conf.d/*.conf` |
 | Static IP changed after a restart | The instance wasn't using a Lightsail static IP. Attach one under Networking |
 | Scheduled jobs (`Schedule::` in `routes/console.php`) silently never run | `crontab` isn't installed or the `schedule:run` entry is missing. `crontab: command not found` means run `sudo apt install -y cron && sudo systemctl enable --now cron`, then add the entry from step 8 |

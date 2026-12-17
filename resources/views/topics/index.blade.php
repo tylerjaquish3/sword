@@ -28,6 +28,13 @@
             <span class="ms-1 badge" style="background: rgba(14,22,40,0.08); color: var(--sword-navy); font-size: 0.68rem;">{{ $activeStudies->count() }}</span>
         </button>
     </li>
+    <li class="nav-item" role="presentation">
+        <button class="nav-link px-4 py-2" id="tab-reading-plans" data-bs-toggle="tab" data-bs-target="#pane-reading-plans" type="button" role="tab"
+            style="border: none; border-bottom: 2px solid transparent; margin-bottom: -2px; border-radius: 0; font-size: 0.88rem; color: #6b7280; background: transparent; font-weight: 600;">
+            <i class="mdi mdi-calendar-check me-1"></i> Reading Plans
+            <span class="ms-1 badge" style="background: rgba(14,22,40,0.08); color: var(--sword-navy); font-size: 0.68rem;">{{ $readingPlans->count() }}</span>
+        </button>
+    </li>
     @if(auth()->user()->is_admin)
     <li class="nav-item" role="presentation">
         <button class="nav-link px-4 py-2" id="tab-proverbs" data-bs-toggle="tab" data-bs-target="#pane-proverbs" type="button" role="tab"
@@ -164,6 +171,9 @@
         @endif
 
     </div>
+
+    {{-- ── Reading Plans Tab ──────────────────────────────────────── --}}
+    @include('topics.partials.reading-plans')
 
     @if(auth()->user()->is_admin)
     <div class="tab-pane fade pt-3" id="pane-proverbs" role="tabpanel">
@@ -360,6 +370,9 @@ $(document).ready(function () {
             var booksTab = document.getElementById('tab-books');
             bootstrap.Tab.getOrCreateInstance(booksTab).show();
             dbg('activated #books tab');
+        } else if (hash === '#reading-plans') {
+            bootstrap.Tab.getOrCreateInstance(document.getElementById('tab-reading-plans')).show();
+            dbg('activated #reading-plans tab');
         } else {
             var topicsTab = document.getElementById('tab-topics');
             bootstrap.Tab.getOrCreateInstance(topicsTab).show();
@@ -368,7 +381,7 @@ $(document).ready(function () {
     } catch (e) {
         dbg('FAILED to activate tab: ' + e.message, true);
         // Fallback: manually show the tabs without Bootstrap
-        var defaultPane = document.getElementById(hash === '#books' ? 'pane-books' : 'pane-topics');
+        var defaultPane = document.getElementById(hash === '#books' ? 'pane-books' : (hash === '#reading-plans' ? 'pane-reading-plans' : 'pane-topics'));
         if (defaultPane) {
             defaultPane.classList.add('active', 'show');
             dbg('applied fallback active/show to ' + defaultPane.id);
@@ -381,6 +394,9 @@ $(document).ready(function () {
     });
     document.getElementById('tab-books').addEventListener('shown.bs.tab', function () {
         history.replaceState(null, '', window.location.pathname + '#books');
+    });
+    document.getElementById('tab-reading-plans').addEventListener('shown.bs.tab', function () {
+        history.replaceState(null, '', window.location.pathname + '#reading-plans');
     });
 
     // Topic modal / save (unchanged)

@@ -12,6 +12,7 @@ use App\Models\Topic;
 use App\Models\Translation;
 use App\Models\UserLogin;
 use App\Models\UserRead;
+use App\Models\UserReadingPlan;
 use App\Models\UserVersePreference;
 use App\Models\Verse;
 use App\Models\VerseComment;
@@ -154,6 +155,9 @@ class HomeController extends Controller
 
         $memorizedCount = Memory::completed()->count();
 
+        $activeReadingPlan = UserReadingPlan::current();
+        $readingPlanProgress = $activeReadingPlan?->progress();
+
         return view('home.index', compact(
             'books',
             'prayerCount',
@@ -180,7 +184,9 @@ class HomeController extends Controller
             'digestStats',
             'digestPastNote',
             'activeMemory',
-            'memorizedCount'
+            'memorizedCount',
+            'activeReadingPlan',
+            'readingPlanProgress'
         ));
     }
     
